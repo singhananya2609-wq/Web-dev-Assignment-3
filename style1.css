@@ -1,0 +1,383 @@
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #222;
+    line-height: 1.5;
+}
+
+/* HEADER */
+header {
+    background-color: #0752b5;
+    color: white;
+    padding: 0.8rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 1.3rem;
+}
+
+nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffb199;
+    transform: translateY(-3px);
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 19rem;
+    padding: 3rem 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f5f5f5;
+}
+
+.intro {
+    animation: slideIn 1.2s ease;
+}
+
+.intro h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.intro h2 {
+    font-size: 2.5rem;
+    color: #e76f51;
+    animation: colorChange 3s infinite alternate;
+}
+
+.intro p {
+    font-size: 0.9rem;
+    margin-top: 0.7rem;
+    color: #555;
+}
+
+/* PROFILE IMAGE */
+.hero::after {
+    content: "";
+    width: 16rem;
+    height: 16rem;
+    flex-shrink: 0;
+    margin-right: 2%;
+    background-image: url("https://cdn-icons-png.flaticon.com/512/4140/4140048.png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    animation: fadeIn 1.5s ease;
+}
+
+/* ABOUT SECTION */
+.about {
+    padding: 2rem 2%;
+}
+
+.about h2,
+.skills h2,
+.projects h2,
+.contact h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+}
+
+.about p {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* SKILLS SECTION */
+.skills {
+    padding: 1rem 2% 2rem;
+}
+
+.skill-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 0 2%;
+}
+
+.skill {
+    background-color: #0752b5;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.skill h3 {
+    font-size: 1rem;
+}
+
+.skill p {
+    font-size: 0.85rem;
+}
+
+.skill:hover {
+    transform: translateY(-6px);
+    background-color: #003d8f;
+}
+
+/* PROJECTS SECTION */
+.projects {
+    padding: 1rem 2% 2rem;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    width: 65%;
+    margin: auto;
+}
+
+.project {
+    background-color: white;
+    min-height: 8rem;
+    padding: 1.5rem;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.project h3 {
+    font-size: 1rem;
+}
+
+.project p {
+    font-size: 0.85rem;
+}
+
+.project:hover {
+    transform: scale(1.02);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* CONTACT SECTION */
+.contact {
+    padding: 1rem 2% 2rem;
+}
+
+form {
+    width: 35%;
+    min-width: 280px;
+    margin: auto;
+    padding: 1.2rem;
+    background-color: white;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+form label {
+    font-size: 0.8rem;
+    margin-bottom: 0.2rem;
+    font-weight: bold;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 0.7rem;
+    border: 1px solid #9aaec4;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border: 2px solid #0752b5;
+}
+
+form button {
+    background-color: #0752b5;
+    color: white;
+    border: none;
+    padding: 0.6rem;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #003d8f;
+    transform: scale(1.03);
+}
+
+/* FOOTER */
+footer {
+    background-color: #0752b5;
+    color: white;
+    text-align: center;
+    padding: 0.7rem;
+    font-size: 0.8rem;
+}
+
+/* BACK TO TOP */
+.back {
+    display: block;
+    width: fit-content;
+    margin: 2rem 1rem 1rem auto;
+    padding: 0.5rem 1rem;
+    background-color: #0752b5;
+    color: white;
+    text-decoration: none;
+    border-radius: 3px;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+
+.back:hover {
+    background-color: #003d8f;
+    transform: translateY(-3px);
+}
+
+/* ANIMATIONS */
+@keyframes colorChange {
+    from {
+        color: #e76f51;
+    }
+    to {
+        color: #f08a5d;
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .hero {
+        padding: 2rem 5%;
+    }
+
+    .intro h1 {
+        font-size: 2.2rem;
+    }
+
+    .intro h2 {
+        font-size: 1.8rem;
+    }
+
+    .hero::after {
+        width: 12rem;
+        height: 12rem;
+    }
+
+    .project-container {
+        width: 85%;
+    }
+
+    form {
+        width: 60%;
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 480px) {
+    header {
+        padding: 1rem;
+    }
+
+    nav {
+        gap: 0.7rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 0.8rem;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .intro h1 {
+        font-size: 2rem;
+    }
+
+    .intro h2 {
+        font-size: 1.6rem;
+    }
+
+    .hero::after {
+        width: 11rem;
+        height: 11rem;
+        margin: 0;
+    }
+
+    .skill-container {
+        grid-template-columns: 1fr;
+    }
+
+    .project-container {
+        width: 100%;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    .about,
+    .skills,
+    .projects,
+    .contact {
+        padding: 1.5rem 4%;
+    }
+}
